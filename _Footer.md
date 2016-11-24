@@ -1,0 +1,1 @@
+[pcsensor-temper](https://github.com/froonix/pcsensor-temper/wiki) wiki
