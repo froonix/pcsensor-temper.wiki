@@ -5,7 +5,7 @@ Tested at Debian Jessie, but there's no guarantee that the package works on ever
 ## Rebuild for other architectures or distributions
 ### development snapshot
 ```bash
-sudo apt install git build-essential devscripts libusb-dev
+sudo apt install git build-essential devscripts libusb-dev dh-exec
 
 git clone "https://github.com/froonix/pcsensor-temper.git"
 cd "pcsensor-temper"
@@ -22,7 +22,7 @@ debuild -us -uc
 
 ### stable release
 ```bash
-sudo apt install build-essential devscripts libusb-dev
+sudo apt install build-essential devscripts libusb-dev dh-exec
 
 wget "https://github.com/froonix/pcsensor-temper/archive/release-1.1.0-3.tar.gz"
 mv "release-1.1.0-3.tar.gz" "pcsensor-temper_1.1.0.orig.tar.gz"
