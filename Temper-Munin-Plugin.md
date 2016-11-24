@@ -20,7 +20,7 @@ env.UNIT        F
 * **LOCATION**: Named location for this sensor.
 
 ## Using virtual hostnames
-You can use a virtual node for this plugin. Set `HOSTNAME` in plugin configuration and change your `munin.conf? on the master:
+You can use a virtual node for this plugin. Set `HOSTNAME` in plugin configuration and change your `munin.conf` on the master:
 
 ```ini
 # real node with some graphs
