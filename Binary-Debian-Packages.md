@@ -24,10 +24,10 @@ debuild -us -uc
 ```bash
 sudo apt install build-essential libusb-dev
 
-wget "https://github.com/froonix/pcsensor-temper/archive/release-1.1.0-2.tar.gz"
-mv "release-1.1.0-2.tar.gz" "pcsensor-temper_1.1.0.orig.tar.gz"
+wget "https://github.com/froonix/pcsensor-temper/archive/release-1.1.0-3.tar.gz"
+mv "release-1.1.0-3.tar.gz" "pcsensor-temper_1.1.0.orig.tar.gz"
 tar xfv "pcsensor-temper_1.1.0.orig.tar.gz"
-cd "pcsensor-temper-release-1.1.0-2"
+cd "pcsensor-temper-release-1.1.0-3"
 
 # Build the package, but don't sign it!
 debuild -us -uc
