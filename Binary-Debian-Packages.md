@@ -1,6 +1,6 @@
-Binary builds for *Debian/amd64* can be found in the [Froonix Repository](https://debrep.froonix.org/froonix/)!
+Experimental binary packages for Debian (currently only amd64) can be found in the [Froonix Repository](https://debrep.froonix.org/froonix/).
 
-Tested at Debian Jessie and Stretch.
+Tested at Debian Jessie, but there's no guarantee that the package works on every Debian release!
 
 ## Rebuild for other architectures or distributions
 ```bash
