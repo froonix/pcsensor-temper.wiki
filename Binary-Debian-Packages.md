@@ -4,7 +4,7 @@ Tested at Debian Jessie and Stretch.
 
 ## Rebuild for other architectures or distributions
 ```bash
-sudo apt install build-essential libusb-dev git
+sudo apt install git build-essential libusb-dev
 git clone "https://github.com/froonix/pcsensor-temper.git"
 cd "pcsensor-temper"
 debuild -us -uc
