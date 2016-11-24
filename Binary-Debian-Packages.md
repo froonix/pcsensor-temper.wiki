@@ -7,5 +7,10 @@ Tested at Debian Jessie, but there's no guarantee that the package works on ever
 sudo apt install git build-essential libusb-dev
 git clone "https://github.com/froonix/pcsensor-temper.git"
 cd "pcsensor-temper"
+
+# Build fake tarball for source format quilt...
+tar cfva ../pcsensor-temper_1.1.0.orig.tar.xz ./
+
+# Build the package, but don't sign it!
 debuild -us -uc
 ```
