@@ -14,7 +14,7 @@ cd "pcsensor-temper"
 #git checkout "foobar"
 
 # Build fake tarball for source format quilt...
-tar cfva ../pcsensor-temper_1.1.0.orig.tar.xz ./
+tar cfva ../pcsensor-temper_1.1.1.orig.tar.xz ./
 
 # Build the package, but don't sign it!
 debuild -us -uc
@@ -24,10 +24,10 @@ debuild -us -uc
 ```bash
 sudo apt install build-essential devscripts libusb-dev dh-exec
 
-wget "https://github.com/froonix/pcsensor-temper/archive/release-1.1.0-3.tar.gz"
-mv "release-1.1.0-3.tar.gz" "pcsensor-temper_1.1.0.orig.tar.gz"
-tar xfv "pcsensor-temper_1.1.0.orig.tar.gz"
-cd "pcsensor-temper-release-1.1.0-3"
+wget "https://github.com/froonix/pcsensor-temper/archive/release-1.1.1-1.tar.gz"
+mv "release-1.1.1-1.tar.gz" "pcsensor-temper_1.1.1.orig.tar.gz"
+tar xfv "pcsensor-temper_1.1.1.orig.tar.gz"
+cd "pcsensor-temper-release-1.1.1-1"
 
 # Build the package, but don't sign it!
 debuild -us -uc
