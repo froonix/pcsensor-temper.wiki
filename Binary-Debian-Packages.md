@@ -14,7 +14,7 @@ cd "pcsensor-temper"
 #git checkout "foobar"
 
 # Build fake tarball for source format quilt...
-tar cfva ../pcsensor-temper_1.1.1.orig.tar.xz ./
+tar cfva ../pcsensor-temper_1.1.1.orig.tar.xz ./ --exclude=.git
 
 # Build the package, but don't sign it!
 debuild -us -uc
